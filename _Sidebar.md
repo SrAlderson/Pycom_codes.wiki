@@ -14,6 +14,6 @@
 **Codigos**
 
 *  [Blink](https://github.com/SrAlderson/Pycom_codes/wiki/Blink)
-*  [Lopy to Lopy]()
+*  [Lopy to Lopy](https://github.com/SrAlderson/Pycom_codes/wiki/Lopy-to-Lopy)
 *  [Transmisor-Actuador]()
 *  [Lopy to RAK7243]()
