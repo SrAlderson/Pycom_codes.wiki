@@ -59,6 +59,7 @@ Para la recepción de datos se tiene que mientras *setblocking* es falso se toma
 Ahora para el nodo 2 lo único que se va a cambiar será el mensaje que se va a enviar, por lo que ahora se emitirá la palabra *IoT* y cuando lo haga el color del led cambiara a amarillo. El código del nodo 2 es el siguiente:
 
 ´´´python
+
 def node_2 ():
 
     pycom.heartbeat(False)
@@ -86,3 +87,15 @@ def node_2 ():
 
         time.sleep(machine.rng() & 0x0F)
 ```
+
+### main.py
+
+Aquí se dejará la exportación de las librerías y funciones necesarias para el funcionamiento del programa. Este archivo va a variar para cada uno de los nodos, por lo que se quitará el comentado de acuerdo al nodo que se vaya a programar, que dando el código de la siguiente manera.
+
+```python
+
+import conectionNodes
+#conectionNodes.node_1()
+conectionNodes.node_2()
+```
+Ya con esto solo queda programar cada uno de los nodos de acuerdo a la función que vayan a ejecutar y realizar la prueba, si todo sale bien debe quedar algo parecido a este [video]().
