@@ -39,4 +39,6 @@ Lo que se hizo en este código fue primero hacer la importación de la librería
 
 Para poder probar el código haciendo uso de la estructura mencionada en la documentación, deberá dirigirse a la parte inferior del Visual Studio y dar click en el boton que dice *upload* con esto se garantiza que la estructura que se creo sea leída correctamente por el dispositivo.
 
+Ya con esto solo queda programar cada uno de los nodos de acuerdo a la función que vayan a ejecutar y realizar la prueba, si todo sale bien debe quedar algo parecido a este [video]().
+
 Nota: Si tiene problemas para que su maquina virtual o SO reconozca su dispositivo Lopy por favor haga [click aqui](https://github.com/SrAlderson/Pycom_codes/wiki/Puerto-Serial) y será redirigido a la posible solución a su problema.
