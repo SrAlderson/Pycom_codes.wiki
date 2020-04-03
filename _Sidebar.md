@@ -1,6 +1,6 @@
 **Inicio**
 
-* [Home](https://github.com/SrAlderson/Pycom_codes/wiki) 
+* [Introducción](https://github.com/SrAlderson/Pycom_codes/wiki) 
 
 **Programas necesarios**
 
