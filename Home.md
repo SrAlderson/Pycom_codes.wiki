@@ -8,4 +8,4 @@ Algunas aplicaciones que se pueden ver reflejadas son las siguientes:
 * Transmisor - Actuador
 * Lopy to RAK7243
 
-La documentación referente a la configuración de los dispositivos mencionados se encuentra en el siguiente [link]()
+La documentación referente a la configuración de los dispositivos mencionados se encuentra en el siguiente [link](https://github.com/SrAlderson/Pycom_codes)
