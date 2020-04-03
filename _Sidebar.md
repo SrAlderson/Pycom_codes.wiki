@@ -9,7 +9,7 @@
 
 **Codigos**
 
-*  [Blink]()
+*  [Blink](https://github.com/SrAlderson/Pycom_codes/wiki/Blink)
 *  [Lopy to Lopy]()
 *  [Transmisor-Actuador]()
 *  [Lopy to RAK7243]()
