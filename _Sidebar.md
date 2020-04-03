@@ -9,7 +9,7 @@
 
 **Adicionales**
 
-* [Puerto serial]()
+* [Puerto serial](https://github.com/SrAlderson/Pycom_codes/wiki/Puerto-Serial)
 
 **Codigos**
 
