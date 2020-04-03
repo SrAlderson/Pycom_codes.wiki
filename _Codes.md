@@ -1,0 +1,1 @@
+A continuación se mostrarán una serie de aplicaciones que se pueden hacer haciendo el uso de dispositivos pycom.
