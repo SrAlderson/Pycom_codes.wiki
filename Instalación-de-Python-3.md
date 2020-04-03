@@ -6,4 +6,4 @@ Para instalar python 3 en nuestra máquina lo que se hará es abrir una terminal
 sudo apt-get update
 sudo apt-get install python3
 ```
-Se digita la contraseña de nuestro ordenador y se finaliza el proceso de instalación
+Se digita la contraseña de nuestro ordenador y se finaliza el proceso de instalación.
